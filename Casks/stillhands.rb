@@ -1,6 +1,6 @@
 cask "stillhands" do
-  version "0.2.0"
-  sha256 "f71bf1f945b4edb7ab02ec385ccbc773eb5c0ae309add08f0ce4f02dc44d0c0e"
+  version "0.3.0"
+  sha256 "3f31cacceee66680eecd476a35af73e00b965a8a10412542312c41a8b2d80dac"
 
   url "https://github.com/fukislim/stillhands/releases/download/v#{version}/Stillhands-#{version}.zip"
   name "Stillhands"
@@ -19,7 +19,10 @@ cask "stillhands" do
 
   uninstall quit: "io.github.fukislim.stillhands"
 
-  zap trash: "~/Library/Preferences/io.github.fukislim.stillhands.plist"
+  zap trash: [
+    "~/Library/Application Support/Stillhands",
+    "~/Library/Preferences/io.github.fukislim.stillhands.plist",
+  ]
 
   caveats <<~EOS
     Stillhands needs Accessibility access to block input:
