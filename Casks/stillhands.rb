@@ -1,6 +1,6 @@
 cask "stillhands" do
-  version "0.3.0"
-  sha256 "3f31cacceee66680eecd476a35af73e00b965a8a10412542312c41a8b2d80dac"
+  version "0.4.0"
+  sha256 "344105507b2d84712e34ba0a6e1559850c12441ee2121f3c31857ad5ac1a204f"
 
   url "https://github.com/fukislim/stillhands/releases/download/v#{version}/Stillhands-#{version}.zip"
   name "Stillhands"
